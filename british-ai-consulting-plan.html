@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>British AI Consulting recap</title>
+<style>
+:root{--ink:#0B1F3A;--body:#2E2E2E;--muted:#6E6E6E;--accent:#0B2A5B;--rule:#D8D8D8;--rule2:#EBEBEB;--fill:#F4F6F8;
+--fd:ui-sans-serif,system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;--fs:'Baskerville','Iowan Old Style','Georgia',serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{font-family:var(--fd);color:var(--body);background:#fff;line-height:1.6;font-size:16px;-webkit-font-smoothing:antialiased;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.page{max-width:720px;margin:0 auto;padding:44px 28px 72px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-bottom:18px;border-bottom:1px solid var(--ink)}
+.top img{height:26px;width:auto;display:block}
+.stamp{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);text-align:right}
+h1{font-family:var(--fs);font-weight:400;font-size:38px;line-height:1.12;color:var(--ink);margin-top:34px;letter-spacing:-.005em}
+.open{margin-top:20px;font-size:17px;line-height:1.65}
+.open p+p{margin-top:12px}
+section{margin-top:40px;break-inside:avoid}
+.num{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);font-weight:600}
+h2{font-family:var(--fs);font-weight:400;font-size:25px;line-height:1.2;color:var(--ink);margin-top:4px;padding-bottom:10px;border-bottom:1px solid var(--rule)}
+.rows{margin-top:6px}
+.row{display:grid;grid-template-columns:150px 1fr;gap:18px;padding:13px 0;border-bottom:1px solid var(--rule2)}
+.row .k{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);padding-top:3px}
+.row .v b,ul.plain li b,.money b{color:var(--ink)}
+.row .v q,.open q,ul.plain li q{font-style:italic;quotes:'"' '"'}
+ul.plain{list-style:none;margin-top:6px}
+ul.plain li{padding:13px 0;border-bottom:1px solid var(--rule2)}
+.steps{margin-top:6px}
+.step{display:grid;grid-template-columns:44px 1fr;gap:14px;padding:16px 0;border-bottom:1px solid var(--rule2)}
+.step .n{font-family:var(--fs);font-size:30px;line-height:1;color:var(--ink)}
+.step h3{font-size:16px;font-weight:600;color:var(--ink)}
+.step .when{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-left:8px;font-weight:400}
+.step p{margin-top:5px}
+.case{margin-top:16px;background:var(--fill);padding:22px 22px 20px}
+.case .who{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.case h3{font-family:var(--fs);font-weight:400;font-size:21px;color:var(--ink);margin-top:2px}
+.case p{margin-top:10px}
+.stats{display:flex;flex-wrap:wrap;margin-top:16px;border-top:1px solid var(--ink)}
+.stats div{flex:1 1 140px;padding:12px 14px 4px 0}
+.stats b{display:block;font-family:var(--fs);font-weight:400;font-size:28px;line-height:1.1;color:var(--ink)}
+.stats span{font-size:12.5px;color:var(--muted);line-height:1.35;display:block;margin-top:3px}
+.quote{display:flex;gap:14px;align-items:flex-start;margin-top:18px;padding-top:16px;border-top:1px solid var(--rule)}
+.quote img{width:52px;height:52px;border-radius:50%;object-fit:cover;flex:none}
+.quote p{margin:0;font-family:var(--fs);font-size:17px;line-height:1.45;color:var(--ink)}
+.quote small{display:block;font-family:var(--fd);font-size:12.5px;color:var(--muted);margin-top:6px}
+.links{margin-top:14px;font-size:15px}
+.links a{margin-right:18px;white-space:nowrap}
+a{color:var(--accent);text-underline-offset:3px}
+.money{margin-top:16px;display:grid;grid-template-columns:1fr 1fr;gap:0;border:1px solid var(--ink)}
+.money>div{padding:18px 20px}
+.money>div+div{border-left:1px solid var(--ink);background:var(--fill)}
+.money .lab{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.money .big{font-family:var(--fs);font-size:26px;line-height:1.15;color:var(--ink);margin-top:6px}
+.money p{margin-top:8px;font-size:15px}
+.qa{margin-top:6px}
+.qa div{padding:14px 0;border-bottom:1px solid var(--rule2)}
+.qa .q{font-family:var(--fs);font-size:18px;color:var(--ink);line-height:1.35}
+.qa .a{margin-top:4px}
+.close{margin-top:40px;padding-top:22px;border-top:1px solid var(--ink);font-size:17px;line-height:1.65}
+.close p+p{margin-top:12px}
+.sig{margin-top:16px;font-family:var(--fs);font-size:20px;color:var(--ink)}
+.sig small{display:block;font-family:var(--fd);font-size:13px;color:var(--muted);margin-top:2px}
+@media (max-width:560px){.page{padding:28px 20px 56px}h1{font-size:30px}.row{grid-template-columns:1fr;gap:2px}.money{grid-template-columns:1fr}.money>div+div{border-left:none;border-top:1px solid var(--ink)}.stamp{font-size:10px}}
+@media print{.page{padding:0;max-width:none}section{margin-top:30px}@page{size:A4;margin:16mm 17mm}}
+html{scroll-behavior:smooth}
+section{scroll-margin-top:70px}
+.nav{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid var(--rule)}
+.nav .in{max-width:720px;margin:0 auto;padding:0 28px;display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+.nav .in::-webkit-scrollbar{display:none}
+.nav a{flex:none;font-size:12.5px;color:var(--muted);text-decoration:none;padding:13px 10px 11px;border-bottom:2px solid transparent;white-space:nowrap;transition:color .2s,border-color .2s}
+.nav a:hover{color:var(--ink)}
+.nav a.on{color:var(--ink);border-bottom-color:var(--ink);font-weight:600}
+.bar{position:fixed;left:0;top:0;height:2px;background:var(--accent);width:0;z-index:6}
+.rise{opacity:1}
+.rise.in{opacity:1;transform:none}
+.step{cursor:default;transition:background .2s}
+.step:hover{background:var(--fill)}
+.qa details{padding:0;border-bottom:1px solid var(--rule2)}
+.qa summary{list-style:none;cursor:pointer;padding:14px 34px 14px 0;position:relative;font-family:var(--fs);font-size:18px;color:var(--ink);line-height:1.35}
+.qa summary::-webkit-details-marker{display:none}
+.qa summary::after{content:"+";position:absolute;right:4px;top:11px;font-family:var(--fd);font-size:22px;color:var(--accent);transition:transform .2s}
+.qa details[open] summary::after{transform:rotate(45deg)}
+.qa details p{padding:0 34px 16px 0}
+.hint{font-size:13px;color:var(--muted);margin-top:8px}
+.next{display:inline-block;margin-top:18px;font-size:14px;text-decoration:none;color:var(--accent);border-bottom:1px solid var(--tint,#C9D3E3);padding-bottom:1px}
+@media (prefers-reduced-motion:reduce){.rise{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+@media print{.nav,.bar,.next{display:none}.rise{opacity:1;transform:none}.qa details p{display:block}}
+</style>
+</head>
+<body>
+<div class="bar"></div>
+<nav class="nav"><div class="in"><a href="#s1">Where you're at</a><a href="#s2">Why now</a><a href="#s3">The plan</a><a href="#s4">Investment</a><a href="#s5">Your words</a><a href="#s6">Next steps</a></div></nav>
+<div class="page">
+<div class="top"><img src="data:image/png;base64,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" alt="closed:in"><div class="stamp">British AI Consulting recap<br>For Jason</div></div>
+<h1>Jason, here's the short version</h1>
+<div class="open"><p>Good talking Monday. I went over the call again, and one line stuck with me: <q>I need to feed them.</q></p><p>Below are the most important takeaways. Monday the 28th I'll take you through the blueprint, with the numbers.</p></div>
+
+<section id="s1" class="rise"><div class="num">01</div><h2>Where you're at</h2><div class="rows">
+<div class="row"><div class="k">Today</div><div class="v"><b>Almost everything comes in through referral.</b> You run email and LinkedIn yourself, on 5 to 6 accounts. LinkedIn gives you about 1.5 half-decent leads a day.</div></div>
+<div class="row"><div class="k">The goal</div><div class="v"><b>1 to 2 qualified leads a day.</b> That's 20 to 40 in a 20-day month. Your definition: <q>qualified people who are in the ICP.</q></div></div>
+<div class="row"><div class="k">Who you want</div><div class="v"><b>Businesses with 10, 20 or 50 staff, doing 2 to 10 million a year.</b> No fixed industry yet.</div></div>
+<div class="row"><div class="k">What a client is worth</div><div class="v"><b>40k to 50k a year, and that's you lowballing it.</b> About 7.5k onboarding plus 3k a month.</div></div>
+</div><a class="next" href="#s2">Next: Why now &rarr;</a></section>
+
+<section id="s2" class="rise"><div class="num">02</div><h2>Why now</h2><ul class="plain">
+<li><b>The closers are coming.</b> 186 applicants in training, 15 to 20 closers in the next month or two. Your words: <q>I need to feed them.</q></li>
+<li><b>They need something coming in.</b> You want them doing outreach plus inbound, so <q>they're not thirsty, they're not hungry.</q></li>
+<li><b>It all runs through you.</b> <q>It's me managing it all and I can't be bothered anymore.</q> You put this at a 7 out of 10.</li>
+</ul><a class="next" href="#s3">Next: The plan &rarr;</a></section>
+
+<section id="s3" class="rise"><div class="num">03</div><h2>The plan, in 3 steps</h2><div class="steps">
+<div class="step"><div class="n">1</div><div><h3>Size your market<span class="when">before the 28th</span></h3><p>Every business with 10 to 50 staff and 2 to 10 million in revenue. Is that 10k companies, 50k, 100k? That number decides the volume and the exact proposal.</p></div></div>
+<div class="step"><div class="n">2</div><div><h3>Reach them at the right moment<span class="when">the blueprint, Monday the 28th</span></h3><p>We watch those companies for signals. Think funding rounds, news, job openings, people leaving a job. The same person gets an email and a LinkedIn message at that moment. The blueprint shows the math behind 1 to 2 qualified leads a day.</p></div></div>
+<div class="step"><div class="n">3</div><div><h3>The start, if it fits<span class="when">January</span></h3><p>LinkedIn can start right away. Email inboxes need three weeks to warm up, so the first emails go out around the end of January, like you said.</p></div></div>
+</div><a class="next" href="#s4">Next: Investment &rarr;</a></section>
+
+<section id="s4" class="rise"><div class="num">04</div><h2>Investment</h2><div class="money"><div><div class="lab">What you invest</div><div class="big">€3,000 to €6,000 a month</div><p>A fixed monthly retainer. Where it lands depends on three things: how many emails we send, how many LinkedIn channels we use, and how many signals we track.</p><p>Plus a commission on the clients that come in through us. Exact numbers on the 28th, once I've sized your market.</p></div><div><div class="lab">The goal it's built around</div><p><b>1 to 2 qualified leads a day.</b> Businesses with 10 to 50 staff and 2 to 10 million in revenue.</p><p><b>Your math:</b> one client is 40k to 50k a year.</p></div></div><a class="next" href="#s5">Next: Your words &rarr;</a></section>
+
+<section id="s5" class="rise"><div class="num">05</div><h2>Your words, and what we do with them</h2><p class="hint">Tap a line to see the answer.</p><div class="qa">
+<details open><summary>"I'm a numbers guy. You put numbers in front of me, things make more sense."</summary><p>So the 28th is numbers. Market size, volume, and how that turns into 1 to 2 qualified leads a day.</p></details>
+<details><summary>"It depends on the budget and the infra cost."</summary><p>Fair. It always has to cost less than it makes you. With a client at 40k to 50k a year, that's the math we'll put on the table.</p></details>
+<details><summary>"It's me managing it all and I can't be bothered anymore."</summary><p>That's the part we take over. You and your closers take the calls.</p></details>
+</div><a class="next" href="#s6">Next: Next steps &rarr;</a></section>
+
+<section id="s6" class="rise"><div class="num">06</div><h2>Next steps</h2><div class="rows">
+<div class="row"><div class="k">Me, this week</div><div class="v">Size your market and build the blueprint.</div></div>
+<div class="row"><div class="k">Monday 28 Dec</div><div class="v"><b>12 PM your time.</b> I take you through the blueprint, the metrics and the exact proposal.</div></div>
+<div class="row"><div class="k">January</div><div class="v">If it fits: LinkedIn first, inboxes warm up, <b>first emails around the end of January.</b></div></div>
+</div></section>
+<div class="close"><p>Questions before then? Just reply to my email. Have a good Christmas, and speak Monday the 28th.</p><div class="sig">Max<small>Max Münstermann, closed:in</small></div></div>
+</div>
+<script>(function(){
+var secs=[].slice.call(document.querySelectorAll("section")),links=[].slice.call(document.querySelectorAll(".nav a")),bar=document.querySelector(".bar");
+window.DEMOPAGE={state:{i:-1}};
+function upd(){var y=window.innerHeight*0.4,i=-1;secs.forEach(function(s,k){if(s.getBoundingClientRect().top<=y)i=k});
+DEMOPAGE.state.i=i;links.forEach(function(a,k){a.classList.toggle("on",k===i)});
+if(i>=0&&links[i]&&links[i].scrollIntoView&&window.innerWidth<760){var p=links[i].parentNode;p.scrollLeft=links[i].offsetLeft-24}
+var h=document.documentElement,m=h.scrollHeight-window.innerHeight;bar.style.width=(m>0?Math.min(100,window.scrollY/m*100):0)+"%"}
+addEventListener("scroll",upd,{passive:true});addEventListener("resize",upd);upd();
+if("IntersectionObserver" in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:0.08});
+document.querySelectorAll(".rise").forEach(function(el){io.observe(el)})}else{document.querySelectorAll(".rise").forEach(function(el){el.classList.add("in")})}
+addEventListener("keydown",function(e){if(e.target.closest&&e.target.closest("summary"))return;var i=DEMOPAGE.state.i;
+if(e.key==="ArrowRight"&&i<secs.length-1){secs[i+1].scrollIntoView()}if(e.key==="ArrowLeft"&&i>0){secs[i-1].scrollIntoView()}});
+})();</script>
+<script>(function(){
+/* open tracking: only on the published page, never from the laptop (file://, localhost), never for the team */
+try{var L=location,q=new URLSearchParams(L.search);
+if(!/^https?:$/.test(L.protocol)||/^(localhost|127\.|0\.0\.0\.0|\[::1\])/.test(L.hostname))return;
+if(q.has("preview")){try{localStorage.setItem("cin_team","1")}catch(e){}return}
+try{if(localStorage.getItem("cin_team")==="1")return}catch(e){}}catch(e){return}
+var u="https://closedin-gtm-os-production.up.railway.app/d/british-ai-consulting-plan/v",v=(self.crypto&&crypto.randomUUID)?crypto.randomUUID():(Date.now().toString(36)+"-"+Math.random().toString(36).slice(2,12)),
+t=0,last=Date.now(),act=Date.now(),IDLE=60000,C={};
+function poke(){act=Date.now()}
+["mousemove","scroll","keydown","touchstart","click","wheel","pointerdown"].forEach(function(e){addEventListener(e,poke,{passive:true,capture:true})});
+/* time counts only while the page is in view and someone moved, scrolled or typed in the last 60 seconds */
+setInterval(function(){var n=Date.now(),d=n-last;last=n;if(d>5000)d=1000;if(document.hidden||n-act>IDLE)return;t+=d;
+var s=window.DEMOPAGE&&DEMOPAGE.state;if(s&&s.i>=0)C[s.i+1]=(C[s.i+1]||0)+d},1000);
+function send(){if(t<3000)return;var cc=[];for(var k in C)cc.push([+k,Math.round(C[k]/1000)]);
+var b=JSON.stringify({v:v,s:Math.round(t/1000),c:cc});
+try{if(navigator.sendBeacon&&navigator.sendBeacon(u,b))return}catch(e){}
+try{fetch(u,{method:"POST",body:b,keepalive:true,mode:"no-cors",headers:{"Content-Type":"text/plain"}})}catch(e){}}
+document.addEventListener("visibilitychange",function(){if(document.hidden)send();else poke()});
+addEventListener("pagehide",send);setTimeout(send,3500);setInterval(send,30000);})();</script>
+</body>
+</html>
